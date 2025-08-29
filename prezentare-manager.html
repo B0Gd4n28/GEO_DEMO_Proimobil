@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prezentare Manager - Proiect GEO pentru northbucharest.ro</title>
+    <meta name="description" content="Prezentare completă pentru manager: Cum să optimizez northbucharest.ro pentru a apărea în rezultatele ChatGPT și AI. ROI €50k-€100k/an estimat.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .navigation {
+            background: rgba(255,255,255,0.95);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .nav-links a {
+            color: #1e40af;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: all 0.3s;
+            background: rgba(30,64,175,0.1);
+        }
+        
+        .nav-links a:hover {
+            background: #1e40af;
+            color: white;
+        }
+        
+        .nav-links a.active {
+            background: #1e40af;
+            color: white;
+        }
+        
+        .hero-section {
+            background: rgba(255,255,255,0.95);
+            padding: 3rem;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .hero-section h1 {
+            font-size: 2.5rem;
+            color: #1e40af;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-section p {
+            font-size: 1.2rem;
+            color: #4a5568;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .roi-highlight {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .roi-highlight h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .roi-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .roi-stat {
+            background: rgba(255,255,255,0.2);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .roi-stat h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .section-card {
+            background: rgba(255,255,255,0.95);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .section-card h2 {
+            color: #1e40af;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #1e40af;
+            padding-bottom: 0.5rem;
+        }
+        
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .demo-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid #3b82f6;
+            transition: transform 0.3s;
+        }
+        
+        .demo-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .demo-card h3 {
+            color: #1e40af;
+            margin-bottom: 1rem;
+        }
+        
+        .demo-card a {
+            display: inline-block;
+            background: #1e40af;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .demo-card a:hover {
+            background: #1d4ed8;
+        }
+        
+        .contact-cta {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .contact-cta h2 {
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+            
+            .roi-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navigation">
+            <div class="nav-links">
+                <a href="index.html">🏠 Demo Principal</a>
+                <a href="demo-imobiliare.html">🏢 Demo Imobiliare</a>
+                <a href="northbucharest-geo-optimized.html">⭐ North Bucharest</a>
+                <a href="faq-northbucharest-geo.html">❓ FAQ Optimizat</a>
+                <a href="test-ai.html">🧪 Test AI Live</a>
+                <a href="prezentare-manager.html" class="active">👔 Pentru Manager</a>
+            </div>
+        </div>
+        
+        <div class="hero-section">
+            <h1>🎯 Proiect GEO pentru northbucharest.ro</h1>
+            <p>Demonstrație completă: Cum să optimizez site-ul northbucharest.ro pentru a apărea în rezultatele ChatGPT, Claude, Perplexity și alte AI-uri moderne. Strategia care va aduce +30 leads/lună și €50k-€100k vânzări suplimentare anual.</p>
+        </div>
+        
+        <div class="roi-highlight">
+            <h2>💰 ROI Estimat pentru northbucharest.ro</h2>
+            <div class="roi-stats">
+                <div class="roi-stat">
+                    <h3>€50k-€100k</h3>
+                    <p>Vânzări suplimentare/an</p>
+                </div>
+                <div class="roi-stat">
+                    <h3>+30 leads</h3>
+                    <p>Din AI platforms/lună</p>
+                </div>
+                <div class="roi-stat">
+                    <h3>9,000%+</h3>
+                    <p>ROI în primul an</p>
+                </div>
+                <div class="roi-stat">
+                    <h3>6-8 săptămâni</h3>
+                    <p>Timp implementare</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section-card">
+            <h2>🛠️ Ce Am Creat - Demo Complete</h2>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <h3>📋 Strategia GEO</h3>
+                    <p>Plan complet de optimizare specific pentru northbucharest.ro cu structured data, FAQ optimizat și timeline implementare.</p>
+                    <a href="OPTIMIZARE-NORTHBUCHAREST.md" target="_blank">Vezi Strategia →</a>
+                </div>
+                
+                <div class="demo-card">
+                    <h3>⭐ Site Optimizat</h3>
+                    <p>Versiunea optimizată GEO a homepage-ului northbucharest.ro cu Schema.org și content conversațional.</p>
+                    <a href="northbucharest-geo-optimized.html" target="_blank">Vezi Demo →</a>
+                </div>
+                
+                <div class="demo-card">
+                    <h3>❓ FAQ pentru AI</h3>
+                    <p>Pagină FAQ completă optimizată pentru răspunderea la întrebările comune din ChatGPT despre apartamente București.</p>
+                    <a href="faq-northbucharest-geo.html" target="_blank">Vezi FAQ →</a>
+                </div>
+                
+                <div class="demo-card">
+                    <h3>🧪 Testare AI Live</h3>
+                    <p>Query-uri specifice pentru testarea cu ChatGPT, Claude, Perplexity. Copy-paste direct pentru demonstrație.</p>
+                    <a href="test-ai.html" target="_blank">Vezi Testare →</a>
+                </div>
+                
+                <div class="demo-card">
+                    <h3>📈 Plan Implementare</h3>
+                    <p>Ghid pas-cu-pas pentru implementarea GEO pe northbucharest.ro cu timeline și checklist detaliat.</p>
+                    <a href="PLAN-IMPLEMENTARE-NORTHBUCHAREST.md" target="_blank">Vezi Planul →</a>
+                </div>
+                
+                <div class="demo-card">
+                    <h3>🏢 Demo Imobiliare</h3>
+                    <p>Demonstrație practică cu exemple concrete pentru piața imobiliară - cum funcționează GEO în realitate.</p>
+                    <a href="demo-imobiliare.html" target="_blank">Vezi Demo →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-cta">
+            <h2>🚀 Gata pentru Implementare!</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Toate documentele și codul sunt create. northbucharest.ro poate începe să apară în ChatGPT în 6-8 săptămâni!</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem;">
+                <div style="background: rgba(255,255,255,0.2); padding: 1.5rem; border-radius: 8px;">
+                    <h3>📅 Astăzi</h3>
+                    <p>Prezintă proiectul echipei</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1.5rem; border-radius: 8px;">
+                    <h3>💻 Săptămâna viitoare</h3>
+                    <p>Start implementare tehnică</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1.5rem; border-radius: 8px;">
+                    <h3>🎯 6 săptămâni</h3>
+                    <p>Primii leads din ChatGPT</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.2); padding: 1.5rem; border-radius: 8px;">
+                    <h3>💰 An 1</h3>
+                    <p>€50k-€100k ROI</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

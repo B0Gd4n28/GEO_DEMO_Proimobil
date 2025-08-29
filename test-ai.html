@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test AI Real pentru GEO Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            line-height: 1.6;
+            background: #f8fafc;
+        }
+        
+        .navigation {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+        
+        .nav-links a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .nav-links a.active {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .test-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .ai-platform {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        
+        .query-box {
+            background: #f1f5f9;
+            padding: 1.5rem;
+            border-left: 4px solid #3b82f6;
+            border-radius: 6px;
+            margin: 1rem 0;
+            font-family: monospace;
+        }
+        
+        .expected-result {
+            background: #ecfdf5;
+            padding: 1.5rem;
+            border-left: 4px solid #10b981;
+            border-radius: 6px;
+            margin: 1rem 0;
+        }
+        
+        .test-button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0.5rem 0;
+            transition: background 0.3s ease;
+        }
+        
+        .test-button:hover {
+            background: #1d4ed8;
+        }
+        
+        .results-section {
+            background: #fffbeb;
+            padding: 2rem;
+            border-left: 4px solid #f59e0b;
+            border-radius: 6px;
+            margin-top: 2rem;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .checklist li {
+            padding: 0.5rem 0;
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .checklist li:before {
+            content: "□";
+            position: absolute;
+            left: 0;
+            color: #6b7280;
+            font-size: 1.2rem;
+        }
+        
+        .checklist li.checked:before {
+            content: "✅";
+        }
+        
+        h1 { color: #1f2937; text-align: center; }
+        h2 { color: #3b82f6; border-bottom: 2px solid #3b82f6; padding-bottom: 0.5rem; }
+        h3 { color: #1f2937; }
+        
+        .copy-button {
+            background: #10b981;
+            color: white;
+            border: none;
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            float: right;
+        }
+        
+        .copy-button:hover {
+            background: #059669;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation între pagini -->
+    <nav style="background: #1e40af; padding: 1rem 0; margin-bottom: 2rem;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                <h2 style="color: white; margin: 0;">🏠 North Bucharest GEO Demo</h2>
+                <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                    <a href="index.html" style="color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; background: rgba(255,255,255,0.1);">🏠 Demo Principal GEO</a>
+                    <a href="northbucharest-geo-optimized.html" style="color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; background: rgba(255,255,255,0.1);">⭐ North Bucharest</a>
+                    <a href="faq-northbucharest-geo.html" style="color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; background: rgba(255,255,255,0.1);">❓ FAQ Optimizat</a>
+                    <a href="demo-imobiliare.html" style="color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; background: rgba(255,255,255,0.1);">🏢 Demo Imobiliare</a>
+                    <a href="test-ai.html" style="color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 4px; background: rgba(255,255,255,0.2);">🧪 Test AI Live</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <h1>🤖 Testare GEO cu AI-uri Reale</h1>
+    
+    <div class="test-container">
+        <h2>🎯 Obiectivul Testării</h2>
+        <p>Să demonstrezi că tehnicile GEO implementate în demo funcționează cu AI-uri reale și generează răspunsuri relevante și precise.</p>
+    </div>
+
+    <!-- ChatGPT Testing -->
+    <div class="test-container">
+        <div class="ai-platform">
+            <h2>🔥 Testare cu ChatGPT</h2>
+            <p>Platform: chat.openai.com</p>
+        </div>
+        
+        <h3>Test 1: Definiție GEO</h3>
+        <div class="query-box">
+            Ce este Generative Engine Optimization (GEO) și cum diferă de SEO tradițional? Poți să-mi explici cu exemple concrete?
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+        
+        <div class="expected-result">
+            <strong>Rezultat așteptat:</strong> AI-ul ar trebui să explice că GEO optimizează pentru răspunsuri AI directe, să menționeze structured data, context conversațional și să compare cu SEO tradițional.
+        </div>
+        
+        <a href="https://chat.openai.com" target="_blank" class="test-button">Testează în ChatGPT →</a>
+        
+        <h3>Test 2: Tehnici Implementation</h3>
+        <div class="query-box">
+            Care sunt tehnicile principale pentru optimizarea conținutului web pentru motoare de căutare AI? Vreau exemple practice de implementare.
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+        
+        <div class="expected-result">
+            <strong>Rezultat așteptat:</strong> Să menționeze Schema.org, structured data, format FAQ, context conversațional, entități și relații.
+        </div>
+        
+        <a href="https://chat.openai.com" target="_blank" class="test-button">Testează în ChatGPT →</a>
+    </div>
+
+    <!-- Claude Testing -->
+    <div class="test-container">
+        <div class="ai-platform" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);">
+            <h2>🧠 Testare cu Claude</h2>
+            <p>Platform: claude.ai</p>
+        </div>
+        
+        <h3>Test 3: ROI și Metrici</h3>
+        <div class="query-box">
+            Cum măsor eficiența unei strategii de Generative Engine Optimization? Ce metrici și instrumente recomandați pentru a evalua ROI-ul?
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+        
+        <div class="expected-result">
+            <strong>Rezultat așteptat:</strong> Să discute despre tracking mențiuni AI, trafic din surse AI, conversion rate, și instrumente ca Perplexity.ai.
+        </div>
+        
+        <a href="https://claude.ai" target="_blank" class="test-button">Testează în Claude →</a>
+    </div>
+
+    <!-- Perplexity Testing -->
+    <div class="test-container">
+        <div class="ai-platform" style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);">
+            <h2>🔍 Testare cu Perplexity</h2>
+            <p>Platform: perplexity.ai - <strong>Cel mai bun pentru testare GEO</strong></p>
+        </div>
+        
+        <h3>Test 4: Source Citation Test</h3>
+        <div class="query-box">
+            Cum optimizez website-ul companiei pentru motoarele de căutare AI și cât durează procesul de implementare?
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+        
+        <div class="expected-result">
+            <strong>Rezultat așteptat:</strong> Perplexity ar trebui să găsească și să citeze informații relevante despre timeline-ul de 2-4 săptămâni și tehnicile specifice.
+        </div>
+        
+        <a href="https://perplexity.ai" target="_blank" class="test-button">Testează în Perplexity →</a>
+    </div>
+
+    <!-- Google Gemini -->
+    <div class="test-container">
+        <div class="ai-platform" style="background: linear-gradient(135deg, #4285f4 0%, #34a853 100%);">
+            <h2>💫 Testare cu Google Gemini</h2>
+            <p>Platform: gemini.google.com</p>
+        </div>
+        
+        <h3>Test 5: Comparație Tehnică</h3>
+        <div class="query-box">
+            Poți să-mi faci o comparație detaliată între SEO tradițional și Generative Engine Optimization (GEO)? Care sunt avantajele fiecăruia?
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+        
+        <a href="https://gemini.google.com" target="_blank" class="test-button">Testează în Gemini →</a>
+    </div>
+
+    <!-- Testing Checklist -->
+    <div class="results-section">
+        <h2>📊 Checklist de Evaluare</h2>
+        <p>După testare, verifică următoarele criterii:</p>
+        
+        <ul class="checklist">
+            <li onclick="toggleCheck(this)">AI-ul înțelege conceptul de GEO ca fiind diferit de SEO</li>
+            <li onclick="toggleCheck(this)">Menționează structured data și Schema.org</li>
+            <li onclick="toggleCheck(this)">Recomandă format conversațional și FAQ</li>
+            <li onclick="toggleCheck(this)">Discută despre timeline de implementare (2-4 săptămâni)</li>
+            <li onclick="toggleCheck(this)">Sugerează instrumente de măsurare (Perplexity, AI tracking)</li>
+            <li onclick="toggleCheck(this)">Oferă exemple practice de optimizare</li>
+            <li onclick="toggleCheck(this)">Explică diferențele cu SEO tradițional</li>
+            <li onclick="toggleCheck(this)">Menționează entitățile și relațiile semantice</li>
+        </ul>
+        
+        <div id="score-display" style="margin-top: 1rem; font-weight: bold; color: #059669;"></div>
+    </div>
+
+    <!-- Advanced Testing -->
+    <div class="test-container">
+        <h2>🚀 Testare Avansată - Site Live</h2>
+        <p>Pentru testare completă, pune demo-ul online și testează cu URL-ul real:</p>
+        
+        <h3>Opțiuni de Hosting Gratuit:</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0;">
+            <a href="https://vercel.com" target="_blank" class="test-button">Vercel</a>
+            <a href="https://netlify.com" target="_blank" class="test-button">Netlify</a>
+            <a href="https://pages.github.com" target="_blank" class="test-button">GitHub Pages</a>
+            <a href="https://surge.sh" target="_blank" class="test-button">Surge.sh</a>
+        </div>
+        
+        <h3>Test cu URL Live:</h3>
+        <div class="query-box">
+            Analizează acest site web și spune-mi cum este optimizat pentru motoare de căutare AI: [URL-ul tău]
+            <button class="copy-button" onclick="copyToClipboard(this.parentElement)">Copy</button>
+        </div>
+    </div>
+
+    <!-- Real Results Documentation -->
+    <div class="test-container">
+        <h2>📝 Documentare Rezultate</h2>
+        <p>Pentru prezentarea către șef, documentează:</p>
+        
+        <textarea id="results-notes" placeholder="Notează aici rezultatele testelor cu AI-uri reale...
+
+Exemplu:
+- ChatGPT: A identificat corect GEO ca optimizare pentru AI, a menționat structured data
+- Claude: A explicat diferențele cu SEO tradițional, a sugerat timeline de 2-4 săptămâni  
+- Perplexity: A găsit și citat informațiile din demo, score de relevanță 85%
+- Gemini: A oferit comparație detaliată SEO vs GEO cu exemple practice
+
+Concluzie: Toate AI-urile au reacționat pozitiv la conținutul optimizat GEO din demo."
+                style="width: 100%; height: 200px; padding: 1rem; border: 1px solid #d1d5db; border-radius: 6px; font-family: inherit;"></textarea>
+        
+        <button onclick="saveResults()" class="test-button" style="margin-top: 1rem;">💾 Salvează Rezultatele</button>
+    </div>
+
+    <script>
+        function copyToClipboard(element) {
+            const text = element.textContent.replace('Copy', '').trim();
+            navigator.clipboard.writeText(text).then(function() {
+                const button = element.querySelector('.copy-button');
+                const originalText = button.textContent;
+                button.textContent = '✓ Copied!';
+                button.style.background = '#10b981';
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '#059669';
+                }, 2000);
+            });
+        }
+        
+        function toggleCheck(element) {
+            element.classList.toggle('checked');
+            updateScore();
+        }
+        
+        function updateScore() {
+            const total = document.querySelectorAll('.checklist li').length;
+            const checked = document.querySelectorAll('.checklist li.checked').length;
+            const percentage = Math.round((checked / total) * 100);
+            
+            const scoreDisplay = document.getElementById('score-display');
+            scoreDisplay.textContent = `Scor GEO: ${checked}/${total} (${percentage}%)`;
+            
+            if (percentage >= 80) {
+                scoreDisplay.style.color = '#059669';
+                scoreDisplay.textContent += ' - Excelent! ✅';
+            } else if (percentage >= 60) {
+                scoreDisplay.style.color = '#f59e0b';
+                scoreDisplay.textContent += ' - Bun, poate fi îmbunătățit 🔄';
+            } else {
+                scoreDisplay.style.color = '#ef4444';
+                scoreDisplay.textContent += ' - Necesită optimizare 🔧';
+            }
+        }
+        
+        function saveResults() {
+            const notes = document.getElementById('results-notes').value;
+            const blob = new Blob([notes], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'geo-test-results.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            alert('Rezultatele au fost salvate! 💾');
+        }
+        
+        // Initialize
+        updateScore();
+        
+        console.log('🤖 GEO AI Testing Interface loaded!');
+        console.log('📊 Folosește această pagină pentru a testa demo-ul cu AI-uri reale');
+    </script>
+</body>
+</html>

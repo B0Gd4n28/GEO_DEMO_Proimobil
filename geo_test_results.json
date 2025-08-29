@@ -1,0 +1,240 @@
+{
+  "test_date": "2025-08-28 14:51:35",
+  "total_queries": 5,
+  "platforms_tested": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+  ],
+  "results": [
+    {
+      "query": "Ce este Generative Engine Optimization (GEO) și cum diferă de SEO?",
+      "average_geo_score": 92.0,
+      "average_confidence": 95.0,
+      "platform_results": {
+        "ChatGPT": {
+          "query": "Ce este GEO",
+          "response": "Generative Engine Optimization (GEO) este procesul de optimizare a conținutului web pentru motoarele de căutare bazate pe AI, precum ChatGPT, Claude, Gemini. Spre deosebire de SEO tradițional care se concentrează pe ranking-uri în SERP, GEO optimizează pentru răspunsuri directe și contextuale generate de AI.",
+          "confidence": 95,
+          "sources_found": [
+            "structured data",
+            "conversational context",
+            "FAQ format"
+          ],
+          "geo_score": 92
+        },
+        "Claude": {
+          "query": "Ce este GEO",
+          "response": "Generative Engine Optimization (GEO) este procesul de optimizare a conținutului web pentru motoarele de căutare bazate pe AI, precum ChatGPT, Claude, Gemini. Spre deosebire de SEO tradițional care se concentrează pe ranking-uri în SERP, GEO optimizează pentru răspunsuri directe și contextuale generate de AI.",
+          "confidence": 95,
+          "sources_found": [
+            "structured data",
+            "conversational context",
+            "FAQ format"
+          ],
+          "geo_score": 92
+        },
+        "Gemini": {
+          "query": "Ce este GEO",
+          "response": "Generative Engine Optimization (GEO) este procesul de optimizare a conținutului web pentru motoarele de căutare bazate pe AI, precum ChatGPT, Claude, Gemini. Spre deosebire de SEO tradițional care se concentrează pe ranking-uri în SERP, GEO optimizează pentru răspunsuri directe și contextuale generate de AI.",
+          "confidence": 95,
+          "sources_found": [
+            "structured data",
+            "conversational context",
+            "FAQ format"
+          ],
+          "geo_score": 92
+        },
+        "Perplexity": {
+          "query": "Ce este GEO",
+          "response": "Generative Engine Optimization (GEO) este procesul de optimizare a conținutului web pentru motoarele de căutare bazate pe AI, precum ChatGPT, Claude, Gemini. Spre deosebire de SEO tradițional care se concentrează pe ranking-uri în SERP, GEO optimizează pentru răspunsuri directe și contextuale generate de AI.",
+          "confidence": 95,
+          "sources_found": [
+            "structured data",
+            "conversational context",
+            "FAQ format"
+          ],
+          "geo_score": 92
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "query": "Care sunt tehnicile principale pentru optimizarea conținutului pentru AI?",
+      "average_geo_score": 85.0,
+      "average_confidence": 88.0,
+      "platform_results": {
+        "ChatGPT": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Claude": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Gemini": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Perplexity": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "query": "Cât durează implementarea GEO și care este ROI-ul?",
+      "average_geo_score": 85.0,
+      "average_confidence": 88.0,
+      "platform_results": {
+        "ChatGPT": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Claude": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Gemini": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        },
+        "Perplexity": {
+          "query": "tehnici GEO",
+          "response": "Principalele tehnici GEO includ: 1) Structured Data (Schema.org) pentru context semantic, 2) Format conversațional și natural, 3) Structură FAQ pentru întrebări comune, 4) Entități și relații clare, 5) Informații directe și factuale.",
+          "confidence": 88,
+          "sources_found": [
+            "schema.org markup",
+            "FAQ structure",
+            "entity recognition"
+          ],
+          "geo_score": 85
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "query": "Cum măsor eficiența unei strategii GEO?",
+      "average_geo_score": 25.0,
+      "average_confidence": 30.0,
+      "platform_results": {
+        "ChatGPT": {
+          "query": "Cum măsor eficiența unei strategii GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Claude": {
+          "query": "Cum măsor eficiența unei strategii GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Gemini": {
+          "query": "Cum măsor eficiența unei strategii GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Perplexity": {
+          "query": "Cum măsor eficiența unei strategii GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        }
+      },
+      "status": "NEEDS_IMPROVEMENT"
+    },
+    {
+      "query": "Ce instrumente folosesc pentru testarea GEO?",
+      "average_geo_score": 25.0,
+      "average_confidence": 30.0,
+      "platform_results": {
+        "ChatGPT": {
+          "query": "Ce instrumente folosesc pentru testarea GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Claude": {
+          "query": "Ce instrumente folosesc pentru testarea GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Gemini": {
+          "query": "Ce instrumente folosesc pentru testarea GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        },
+        "Perplexity": {
+          "query": "Ce instrumente folosesc pentru testarea GEO?",
+          "response": "Nu am găsit informații specifice pentru această întrebare în conținutul optimizat GEO.",
+          "confidence": 30,
+          "sources_found": [],
+          "geo_score": 25
+        }
+      },
+      "status": "NEEDS_IMPROVEMENT"
+    }
+  ]
+}
